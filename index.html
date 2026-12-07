@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4faf5">
+  <meta name="description" content="Healthbook, panduan kesehatan keluarga dengan bahasa sederhana untuk masyarakat.">
+  <title>Healthbook — Panduan Sehat Keluarga</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="navbar">
+    <a href="#" class="brand" aria-label="Healthbook beranda">
+      <span class="brand-icon">✚</span>
+      <span>
+        <strong>Healthbook</strong>
+        <small>Panduan Sehat Keluarga</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#" class="nav-link active">Beranda</a>
+      <a href="#kategori" class="nav-link">Kategori</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+    </nav>
+
+    <a href="#kontak" class="nav-contact">Kontak Kesehatan ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">SEHAT BERSAMA, MULAI DARI KELUARGA</span>
+
+        <h1>Sehat Bersama,<br>
+          <span>Keluarga Bahagia!</span>
+        </h1>
+
+        <p>
+          Panduan kesehatan keluarga dengan bahasa sederhana.
+          Temukan tips dan informasi kesehatan yang mudah dipahami.
+        </p>
+
+        <a href="#kategori" class="primary-button">
+          Jelajahi Tips <span>→</span>
+        </a>
+
+        <div class="hero-note">
+          <span>✓</span> Gratis dan mudah diakses
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Ilustrasi keluarga sehat">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+
+        <div class="house">
+          <div class="roof"></div>
+          <div class="house-body">
+            <div class="window"></div>
+            <div class="door"></div>
+          </div>
+        </div>
+
+        <div class="family">
+          <div class="person father">
+            <div class="head">
+              <div class="hair"></div>
+              <div class="eyes"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+            <div class="arm arm-left"></div>
+            <div class="arm arm-right"></div>
+          </div>
+
+          <div class="person mother">
+            <div class="head">
+              <div class="hair"></div>
+              <div class="eyes"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+          </div>
+
+          <div class="child child-one">
+            <div class="head">
+              <div class="hair"></div>
+              <div class="eyes"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+          </div>
+
+          <div class="child child-two">
+            <div class="head">
+              <div class="hair"></div>
+              <div class="eyes"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+          </div>
+        </div>
+
+        <div class="hero-heart">♥</div>
+        <div class="hero-leaf leaf-one">✿</div>
+        <div class="hero-leaf leaf-two">✿</div>
+      </div>
+    </section>
+
+    <section class="search-section" aria-label="Cari artikel">
+      <form class="search-box" id="searchForm">
+        <span class="search-icon">⌕</span>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Cari tips kesehatan..."
+          aria-label="Cari tips kesehatan"
+        >
+        <button type="submit">Cari</button>
+      </form>
+    </section>
+
+    <section class="section categories-section" id="kategori">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">JELAJAHI HEALTHBOOK</span>
+          <h2>Informasi untuk Keluarga</h2>
+        </div>
+        <p>Pilih topik yang ingin kamu ketahui.</p>
+      </div>
+
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card category-pink" data-category="kehamilan">
+          <span class="category-illustration">🤰</span>
+          <strong>Ibu Hamil</strong>
+          <span class="category-description">Kehamilan dan persalinan</span>
+        </button>
+
+        <button class="category-card category-blue" data-category="anak">
+          <span class="category-illustration">👶</span>
+          <strong>Bayi dan Anak</strong>
+          <span class="category-description">Tumbuh kembang dan kesehatan</span>
+        </button>
+
+        <button class="category-card category-yellow" data-category="pertolongan">
+          <span class="category-illustration">🩹</span>
+          <strong>Pertolongan Pertama</strong>
+          <span class="category-description">Tindakan awal saat cedera</span>
+        </button>
+
+        <button class="category-card category-green" data-category="keluarga">
+          <span class="category-illustration">🏡</span>
+          <strong>Kesehatan Keluarga</strong>
+          <span class="category-description">Gizi dan pola hidup sehat</span>
+        </button>
+
+        <button class="category-card category-purple" data-category="lansia">
+          <span class="category-illustration">👵</span>
+          <strong>Kesehatan Lansia</strong>
+          <span class="category-description">Menjaga kesehatan usia lanjut</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section articles-section" id="artikel">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">BACA DAN PELAJARI</span>
+          <h2 id="articleHeading">Tips Kesehatan Pilihan</h2>
+        </div>
+        <button class="text-button" id="showAllButton">Lihat Semua →</button>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+        <!-- Artikel dibuat otomatis oleh JavaScript -->
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <span>🔎</span>
+        <h3>Artikel belum ditemukan</h3>
+        <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
+        <button class="primary-button" id="resetSearch">Lihat Semua Artikel</button>
+      </div>
+    </section>
+
+    <section class="emergency-banner">
+      <div class="emergency-icon">!</div>
+      <div>
+        <strong>Kenali tanda bahaya kesehatan</strong>
+        <p>
+          Jika mengalami kondisi darurat, segera cari pertolongan
+          medis. Jangan menunda pemeriksaan.
+        </p>
+      </div>
+      <a href="#kontak">Informasi Pertolongan →</a>
+    </section>
+
+    <section class="section about-section" id="tentang">
+      <div class="about-icon">💚</div>
+      <div>
+        <span class="section-kicker">TENTANG HEALTHBOOK</span>
+        <h2>Informasi sehat untuk semua</h2>
+        <p>
+          Healthbook adalah media edukasi kesehatan keluarga yang
+          dikembangkan sebagai bagian dari program KKN.
+          Kami ingin membantu masyarakat mendapatkan informasi
+          kesehatan yang mudah dipahami dan bermanfaat dalam
+          kehidupan sehari-hari.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <div>
+        <span class="section-kicker">BUTUH BANTUAN?</span>
+        <h2>Jangan ragu mencari pertolongan</h2>
+        <p>
+          Untuk pemeriksaan kesehatan, hubungi bidan desa,
+          puskesmas, atau fasilitas kesehatan terdekat.
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <span>🏥</span>
+        <strong>Fasilitas Kesehatan Terdekat</strong>
+        <p>Tambahkan informasi bidan desa atau puskesmas di sini.</p>
+        <small>Informasi kontak dapat diisi oleh tim KKN.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="brand footer-brand">
+      <span class="brand-icon">✚</span>
+      <span>
+        <strong>Healthbook</strong>
+        <small>Panduan Sehat Keluarga</small>
+      </span>
+    </a>
+
+    <p>© 2026 Healthbook · Program KKN</p>
+    <p class="footer-note">Informasi edukasi, bukan pengganti pemeriksaan tenaga kesehatan.</p>
+  </footer>
+
+  <div class="modal" id="articleModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <article class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Tutup artikel">×</button>
+
+      <div class="modal-header">
+        <span class="modal-emoji" id="modalEmoji">📖</span>
+        <span class="article-category" id="modalCategory">Kategori</span>
+      </div>
+
+      <h2 id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="medical-note">
+        <strong>Catatan kesehatan</strong>
+        <p>
+          Informasi ini bersifat edukasi. Untuk diagnosis,
+          pengobatan, atau kondisi yang memburuk, konsultasikan
+          dengan tenaga kesehatan.
+        </p>
+      </div>
+
+      <button class="primary-button modal-back" id="modalBack">
+        Kembali ke Artikel
+      </button>
+    </article>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+</body>
+</html>
